@@ -38,7 +38,7 @@ const myLocation = { city: "Jodhpur", country: "India" };
 // Defined
 const createUserProfile = (user, location) => {
     //   return `my name is ${user.name} and I am living in city: ${myLocation.city}`;
-    return Object.assign(Object.assign({}, user), location);
+    return { ...user, ...location };
 };
 // call
 // console.log(createUserProfile(user, myLocation));
